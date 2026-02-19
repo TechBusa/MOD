@@ -1,0 +1,522 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>MOD | Best Burgers in Rosebank & Johannesburg</title>
+    <meta name="description" content="MOD Restaurant at The Zone @ Rosebank. Serving the best smashed beef burgers, crispy chicken, and plant-based VMOD burgers in Johannesburg. Open daily 10AM - 9PM.">
+    <meta name="keywords" content="MOD Burger, Rosebank restaurants, best burger Johannesburg, smashed patties, vegan burgers Johannesburg, The Zone Rosebank food">
+    <meta name="author" content="MOD Restaurant">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook / WhatsApp Display -->
+    <meta property="og:type" content="restaurant.restaurant">
+    <meta property="og:url" content="https://mod.co.za/">
+    <meta property="og:title" content="MOD | Modern Burgers. Rosebank.">
+    <meta property="og:description" content="Premium smashed burgers, southern fried chicken, and plant-based eats. Visit us at The Zone @ Rosebank.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1965&auto=format&fit=crop">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MOD | Modern Burgers. Rosebank.">
+    <meta name="twitter:description" content="Premium smashed burgers and shakes in Rosebank.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1965&auto=format&fit=crop">
+
+    <!-- Structured Data (JSON-LD) for Local SEO -->
+    <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "FastFoodRestaurant",
+          "name": "MOD Restaurant",
+          "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1965&auto=format&fit=crop",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Shop LG05D, The Zone @ Rosebank, Oxford Rd",
+            "addressLocality": "Rosebank",
+            "addressRegion": "Johannesburg",
+            "postalCode": "2196",
+            "addressCountry": "ZA"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": -26.147,
+            "longitude": 28.042
+          },
+          "url": "https://mod.co.za",
+          "telephone": "+27115686558",
+          "servesCuisine": "Burger",
+          "priceRange": "R 70 - R 150",
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+              ],
+              "opens": "10:00",
+              "closes": "21:00"
+            }
+          ],
+          "menu": "https://mod.co.za/#menu"
+        }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --mod-yellow: #FFD700;
+            --mod-black: #111111;
+            --mod-grey: #222222;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--mod-black);
+            color: white;
+        }
+
+        h1, h2, h3, .brand-font {
+            font-family: 'Anton', sans-serif;
+            letter-spacing: 1px;
+        }
+
+        .text-mod-yellow {
+            color: var(--mod-yellow);
+        }
+
+        .bg-mod-yellow {
+            background-color: var(--mod-yellow);
+        }
+
+        .hover-scale {
+            transition: transform 0.3s ease;
+        }
+
+            .hover-scale:hover {
+                transform: scale(1.02);
+            }
+
+        .pattern-bg {
+            background-image: radial-gradient(#333 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+        /* Hide scrollbar for horizontal scrolling tabs */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-mod-yellow selection:text-black">
+
+    <!-- Navbar -->
+    <!-- Added id="navbar" and default bg-transparent for JS toggle -->
+    <nav class="fixed w-full z-50 bg-transparent transition-all duration-300 border-b border-transparent" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex-shrink-0">
+                    <a href="#" class="brand-font text-4xl text-mod-yellow tracking-wider drop-shadow-lg" aria-label="MOD Home">MOD</a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="text-white hover:text-mod-yellow px-3 py-2 rounded-md text-sm font-bold tracking-wide transition-colors">HOME</a>
+                        <a href="#menu" class="text-white hover:text-mod-yellow px-3 py-2 rounded-md text-sm font-bold tracking-wide transition-colors">MENU</a>
+                        <a href="#about" class="text-white hover:text-mod-yellow px-3 py-2 rounded-md text-sm font-bold tracking-wide transition-colors">ABOUT</a>
+                        <a href="#contact" class="bg-mod-yellow text-black hover:bg-white px-5 py-2 rounded-sm text-sm font-black tracking-wide transition-all shadow-md hover:shadow-yellow-500/20">FIND US</a>
+                    </div>
+                </div>
+                <div class="-mr-2 flex md:hidden">
+                    <button type="button" onclick="toggleMobileMenu()" class="inline-flex items-center justify-center p-3 rounded-md text-gray-200 hover:text-white hover:bg-white/10 focus:outline-none transition-colors" aria-label="Open main menu">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="hidden md:hidden bg-zinc-900 absolute w-full border-b border-gray-800 shadow-xl" id="mobile-menu">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#home" onclick="toggleMobileMenu()" class="text-white block px-3 py-3 rounded-md text-lg font-medium border-b border-gray-800 hover:bg-zinc-800 transition-colors">HOME</a>
+                <a href="#menu" onclick="toggleMobileMenu()" class="text-white block px-3 py-3 rounded-md text-lg font-medium border-b border-gray-800 hover:bg-zinc-800 transition-colors">MENU</a>
+                <a href="#about" onclick="toggleMobileMenu()" class="text-white block px-3 py-3 rounded-md text-lg font-medium border-b border-gray-800 hover:bg-zinc-800 transition-colors">ABOUT</a>
+                <a href="#contact" onclick="toggleMobileMenu()" class="text-mod-yellow block px-3 py-3 rounded-md text-lg font-bold mt-2 hover:bg-zinc-800 transition-colors">FIND US <i class="fas fa-arrow-right ml-2 text-sm"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Image Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1965&auto=format&fit=crop" alt="Background Burger" class="w-full h-full object-cover opacity-40 transform scale-105" loading="eager">
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-black/30"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 w-full pt-16">
+            <span class="text-mod-yellow font-bold tracking-[0.2em] uppercase text-xs md:text-sm mb-6 block animate-fade-in" style="animation-delay: 0.1s;">The Zone @ Rosebank</span>
+            <h1 class="text-6xl sm:text-7xl md:text-8xl lg:text-9xl mb-6 leading-[0.9] text-white drop-shadow-2xl animate-fade-in" style="animation-delay: 0.2s;">
+                MODERN<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-mod-yellow to-yellow-500">BURGER</span>
+            </h1>
+            <p class="mt-6 max-w-lg mx-auto text-lg md:text-xl text-gray-200 font-light mb-12 px-4 leading-relaxed animate-fade-in" style="animation-delay: 0.3s;">
+                Premium ingredients. Bold flavors. <br class="hidden sm:block">The best burger experience in Johannesburg.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 px-6 sm:px-0 animate-fade-in" style="animation-delay: 0.4s;">
+                <a href="#menu" class="px-8 py-4 bg-mod-yellow text-black font-bold text-lg rounded-sm hover:bg-white transition-all transform hover:-translate-y-1 shadow-lg shadow-yellow-500/20 w-full sm:w-auto text-center border-2 border-mod-yellow hover:border-white">
+                    VIEW MENU
+                </a>
+                <a href="#contact" class="px-8 py-4 border-2 border-white text-white font-bold text-lg rounded-sm hover:bg-white hover:text-black transition-all w-full sm:w-auto text-center">
+                    GET DIRECTIONS
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="bg-mod-yellow text-black py-4 overflow-hidden whitespace-nowrap border-y-4 border-black relative z-20">
+        <div class="inline-block animate-marquee">
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">OPEN DAILY 10AM - 9PM</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">•</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">FRESH INGREDIENTS</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">•</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">100% BEEF</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">•</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">PLANT BASED OPTIONS</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">•</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">ROSEBANK</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">•</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">OPEN DAILY 10AM - 9PM</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">•</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">FRESH INGREDIENTS</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">•</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">100% BEEF</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">•</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">PLANT BASED OPTIONS</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">•</span>
+            <span class="mx-4 md:mx-8 font-black text-lg md:text-xl italic">ROSEBANK</span>
+        </div>
+    </div>
+    <style>
+        .animate-marquee {
+            animation: marquee 20s linear infinite;
+        }
+
+        @keyframes marquee {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+    </style>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-20 px-4 sm:px-6 lg:px-8 bg-[#111] pattern-bg relative">
+        <div class="absolute top-0 left-0 w-full h-20 bg-gradient-to-b from-black to-transparent"></div>
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-5xl md:text-6xl text-white mb-4 drop-shadow-md">OUR <span class="text-mod-yellow">MENU</span></h2>
+                <div class="w-24 h-1.5 bg-mod-yellow mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-400 text-sm md:text-base tracking-wide">Hand-smashed patties. House-made sauces. Made to order.</p>
+            </div>
+
+            <!-- Categories Tabs - Mobile Optimized -->
+            <div class="sticky top-20 z-30 bg-[#111]/95 backdrop-blur py-4 mb-8 -mx-4 px-4 md:mx-0 md:bg-transparent md:static md:p-0">
+                <div class="flex flex-nowrap md:flex-wrap justify-start md:justify-center gap-3 md:gap-4 overflow-x-auto no-scrollbar snap-x">
+                    <button onclick="filterMenu('all')" class="menu-tab active flex-shrink-0 snap-center px-6 py-2 rounded-full border-2 border-mod-yellow bg-mod-yellow text-black font-bold hover:bg-white hover:border-white transition-all whitespace-nowrap text-sm md:text-base">ALL</button>
+                    <button onclick="filterMenu('beef')" class="menu-tab flex-shrink-0 snap-center px-6 py-2 rounded-full border-2 border-gray-700 text-gray-300 font-bold hover:border-mod-yellow hover:text-mod-yellow hover:bg-zinc-800 transition-all whitespace-nowrap text-sm md:text-base">BEEF</button>
+                    <button onclick="filterMenu('chicken')" class="menu-tab flex-shrink-0 snap-center px-6 py-2 rounded-full border-2 border-gray-700 text-gray-300 font-bold hover:border-mod-yellow hover:text-mod-yellow hover:bg-zinc-800 transition-all whitespace-nowrap text-sm md:text-base">CHICKEN</button>
+                    <button onclick="filterMenu('plant')" class="menu-tab flex-shrink-0 snap-center px-6 py-2 rounded-full border-2 border-gray-700 text-gray-300 font-bold hover:border-mod-yellow hover:text-mod-yellow hover:bg-zinc-800 transition-all whitespace-nowrap text-sm md:text-base">PLANT-BASED</button>
+                    <button onclick="filterMenu('sides')" class="menu-tab flex-shrink-0 snap-center px-6 py-2 rounded-full border-2 border-gray-700 text-gray-300 font-bold hover:border-mod-yellow hover:text-mod-yellow hover:bg-zinc-800 transition-all whitespace-nowrap text-sm md:text-base">SIDES & SHAKES</button>
+                </div>
+            </div>
+
+            <!-- Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8" id="menu-grid">
+
+                <!-- Beef -->
+                <div class="menu-item beef bg-zinc-900 rounded-lg p-6 border border-zinc-800 hover:border-mod-yellow transition-all duration-300 group hover:-translate-y-1 hover:shadow-xl hover:shadow-yellow-900/10">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl text-white group-hover:text-mod-yellow transition-colors font-bold">Double MOD Cheese</h3>
+                        <span class="text-xl font-bold text-mod-yellow">R 127</span>
+                    </div>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">Two beef patties, American cheese, crisp lettuce, fresh tomato, and signature MOD mayo.</p>
+                    <div class="flex gap-2">
+                        <span class="text-[10px] uppercase font-bold tracking-wider bg-zinc-800 px-2 py-1 rounded text-gray-300 group-hover:bg-zinc-700">Popular</span>
+                    </div>
+                </div>
+
+                <div class="menu-item beef bg-zinc-900 rounded-lg p-6 border border-zinc-800 hover:border-mod-yellow transition-all duration-300 group hover:-translate-y-1 hover:shadow-xl hover:shadow-yellow-900/10">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl text-white group-hover:text-mod-yellow transition-colors font-bold">Double Cheese & Bacon</h3>
+                        <span class="text-xl font-bold text-mod-yellow">R 143</span>
+                    </div>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">Two beef patties, American cheese, crispy smoked bacon, lettuce, tomato, MOD mayo.</p>
+                </div>
+
+                <div class="menu-item beef bg-zinc-900 rounded-lg p-6 border border-zinc-800 hover:border-mod-yellow transition-all duration-300 group hover:-translate-y-1 hover:shadow-xl hover:shadow-yellow-900/10">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl text-white group-hover:text-mod-yellow transition-colors font-bold">Double Southstyle</h3>
+                        <span class="text-xl font-bold text-mod-yellow">R 132</span>
+                    </div>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">Oklahoma style smashed beef and onion burger, American cheese, sweet pickles, MOD mayo.</p>
+                    <div class="flex gap-2">
+                        <span class="text-[10px] uppercase font-bold tracking-wider bg-zinc-800 px-2 py-1 rounded text-gray-300 group-hover:bg-zinc-700">Smashed</span>
+                    </div>
+                </div>
+
+                <!-- Chicken -->
+                <div class="menu-item chicken bg-zinc-900 rounded-lg p-6 border border-zinc-800 hover:border-mod-yellow transition-all duration-300 group hover:-translate-y-1 hover:shadow-xl hover:shadow-yellow-900/10">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl text-white group-hover:text-mod-yellow transition-colors font-bold">Korean Chicken</h3>
+                        <span class="text-xl font-bold text-mod-yellow">R 117</span>
+                    </div>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">Southern fried chicken breast, sticky Korean sauce, crunchy kimchi slaw, fresh avo & ranch mayo.</p>
+                </div>
+
+                <div class="menu-item chicken bg-zinc-900 rounded-lg p-6 border border-zinc-800 hover:border-mod-yellow transition-all duration-300 group hover:-translate-y-1 hover:shadow-xl hover:shadow-yellow-900/10">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl text-white group-hover:text-mod-yellow transition-colors font-bold">Southern Fried</h3>
+                        <span class="text-xl font-bold text-mod-yellow">R 78</span>
+                    </div>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">Crispy chicken breast with southern fried coating, lettuce, tomato & MOD mayo.</p>
+                </div>
+
+                <!-- Plant -->
+                <div class="menu-item plant bg-zinc-900 rounded-lg p-6 border border-zinc-800 hover:border-mod-yellow transition-all duration-300 group hover:-translate-y-1 hover:shadow-xl hover:shadow-yellow-900/10">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl text-white group-hover:text-mod-yellow transition-colors font-bold">VMOD Cheese</h3>
+                        <span class="text-xl font-bold text-mod-yellow">R 71</span>
+                    </div>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">Whole-food veggie burger, cheese, lettuce, tomato & MOD mayo. 100% Vegetarian.</p>
+                    <div class="flex gap-2">
+                        <span class="text-[10px] uppercase font-bold tracking-wider border border-green-600 text-green-500 px-2 py-1 rounded">Vegetarian</span>
+                    </div>
+                </div>
+
+                <div class="menu-item plant bg-zinc-900 rounded-lg p-6 border border-zinc-800 hover:border-mod-yellow transition-all duration-300 group hover:-translate-y-1 hover:shadow-xl hover:shadow-yellow-900/10">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl text-white group-hover:text-mod-yellow transition-colors font-bold">VMOD Kimchi Avo</h3>
+                        <span class="text-xl font-bold text-mod-yellow">R 89</span>
+                    </div>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">Whole-food veggie burger, kimchi slaw, fresh avocado & MOD mayo.</p>
+                    <div class="flex gap-2">
+                        <span class="text-[10px] uppercase font-bold tracking-wider border border-green-600 text-green-500 px-2 py-1 rounded">Vegan Option</span>
+                    </div>
+                </div>
+
+                <!-- Sides -->
+                <div class="menu-item sides bg-zinc-900 rounded-lg p-6 border border-zinc-800 hover:border-mod-yellow transition-all duration-300 group hover:-translate-y-1 hover:shadow-xl hover:shadow-yellow-900/10">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl text-white group-hover:text-mod-yellow transition-colors font-bold">Truffle Fries</h3>
+                        <span class="text-xl font-bold text-mod-yellow">R 55</span>
+                    </div>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">Fresh hand-cut potato fries tossed in parmesan and truffle oil.</p>
+                </div>
+
+                <div class="menu-item sides bg-zinc-900 rounded-lg p-6 border border-zinc-800 hover:border-mod-yellow transition-all duration-300 group hover:-translate-y-1 hover:shadow-xl hover:shadow-yellow-900/10">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="text-2xl text-white group-hover:text-mod-yellow transition-colors font-bold">Oreo Shake</h3>
+                        <span class="text-xl font-bold text-mod-yellow">R 60</span>
+                    </div>
+                    <p class="text-gray-400 mb-6 text-sm leading-relaxed">Thick, creamy milkshake blended with real Oreos.</p>
+                </div>
+
+            </div>
+
+            <div class="mt-16 text-center">
+                <a href="https://www.ubereats.com" target="_blank" class="inline-flex items-center justify-center gap-3 px-8 py-4 bg-transparent border-2 border-mod-yellow text-mod-yellow font-black text-lg rounded-sm hover:bg-mod-yellow hover:text-black transition-all w-full md:w-auto transform hover:scale-105" aria-label="Order Delivery on UberEats">
+                    <i class="fas fa-motorcycle text-xl"></i> ORDER DELIVERY
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 md:py-24 bg-white text-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-16 items-center">
+                <div class="relative order-2 lg:order-1 group">
+                    <div class="absolute -top-4 -left-4 w-full h-full border-4 border-mod-yellow z-0 hidden md:block transition-transform duration-500 group-hover:translate-x-2 group-hover:translate-y-2"></div>
+                    <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?q=80&w=2071&auto=format&fit=crop" alt="Restaurant Vibe Interior" class="relative z-10 w-full h-[350px] md:h-[500px] object-cover grayscale group-hover:grayscale-0 transition-all duration-700 shadow-2xl rounded-sm" loading="lazy">
+                </div>
+                <div class="order-1 lg:order-2">
+                    <h2 class="text-5xl md:text-7xl mb-6 leading-tight">THE MOD <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-mod-yellow to-yellow-600">EXPERIENCE</span></h2>
+                    <p class="text-lg md:text-xl font-light mb-6 leading-relaxed">
+                        Located in the heart of The Zone @ Rosebank, MOD is redefining the fast-food landscape. We aren't just about speed; we're about <span class="font-bold bg-mod-yellow px-1">quality without compromise</span>.
+                    </p>
+                    <p class="text-base md:text-lg text-gray-600 mb-8 leading-relaxed">
+                        Whether you are grabbing a quick lunch, meeting friends before a movie, or craving a late-night bite, our industrial-chic space offers the perfect backdrop. From our smashed beef patties to our innovative plant-based VMOD range, we serve food that looks good and tastes even better.
+                    </p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center gap-4">
+                            <span class="bg-black text-mod-yellow w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0"><i class="fas fa-check text-xs"></i></span>
+                            <span class="font-bold text-lg">Fresh, never frozen beef</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="bg-black text-mod-yellow w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0"><i class="fas fa-check text-xs"></i></span>
+                            <span class="font-bold text-lg">Hand-cut fries</span>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <span class="bg-black text-mod-yellow w-8 h-8 rounded-full flex items-center justify-center flex-shrink-0"><i class="fas fa-check text-xs"></i></span>
+                            <span class="font-bold text-lg">Sustainable packaging</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map/Location Section -->
+    <section id="contact" class="bg-[#111] text-white">
+        <div class="grid grid-cols-1 lg:grid-cols-2">
+            <!-- Info -->
+            <div class="p-8 md:p-12 lg:p-24 flex flex-col justify-center order-2 lg:order-1 bg-zinc-900/50">
+                <h2 class="text-5xl text-mod-yellow mb-12">VISIT US</h2>
+
+                <div class="space-y-10">
+                    <div class="flex items-start gap-6 group">
+                        <div class="w-12 h-12 bg-zinc-800 rounded-full flex items-center justify-center flex-shrink-0 group-hover:bg-mod-yellow group-hover:text-black transition-colors">
+                            <i class="fas fa-map-marker-alt text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Location</h3>
+                            <p class="text-gray-400 leading-relaxed">Shop LG05D, The Zone @ Rosebank<br>Oxford Rd, Rosebank<br>Johannesburg, 2196</p>
+                            <a href="https://maps.google.com" target="_blank" class="inline-block mt-2 text-mod-yellow text-sm font-bold border-b border-mod-yellow hover:text-white hover:border-white transition-colors">GET DIRECTIONS</a>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6 group">
+                        <div class="w-12 h-12 bg-zinc-800 rounded-full flex items-center justify-center flex-shrink-0 group-hover:bg-mod-yellow group-hover:text-black transition-colors">
+                            <i class="fas fa-clock text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Opening Hours</h3>
+                            <p class="text-gray-400 leading-relaxed">Monday - Sunday<br>10:00 AM - 9:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-6 group">
+                        <div class="w-12 h-12 bg-zinc-800 rounded-full flex items-center justify-center flex-shrink-0 group-hover:bg-mod-yellow group-hover:text-black transition-colors">
+                            <i class="fas fa-phone-alt text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Contact</h3>
+                            <a href="tel:0115686558" class="text-gray-400 hover:text-white transition-colors text-lg">011 568 6558</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-16 flex gap-6">
+                    <a href="#" aria-label="Follow us on Instagram" class="w-14 h-14 bg-zinc-800 rounded-full flex items-center justify-center text-white hover:bg-mod-yellow hover:text-black hover:-translate-y-1 transition-all shadow-lg">
+                        <i class="fab fa-instagram text-2xl"></i>
+                    </a>
+                    <a href="#" aria-label="Follow us on Facebook" class="w-14 h-14 bg-zinc-800 rounded-full flex items-center justify-center text-white hover:bg-mod-yellow hover:text-black hover:-translate-y-1 transition-all shadow-lg">
+                        <i class="fab fa-facebook-f text-2xl"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Map Placeholder (Grayscale) -->
+            <div class="h-80 md:h-[600px] lg:h-auto bg-zinc-800 relative group overflow-hidden order-1 lg:order-2">
+                <!-- Using an image to represent map for demo purposes -->
+                <img src="https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?q=80&w=2662&auto=format&fit=crop" class="w-full h-full object-cover grayscale opacity-60 group-hover:opacity-80 transition-all duration-700 transform group-hover:scale-105" alt="Map Location at The Zone Rosebank" loading="lazy">
+                <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                    <div class="bg-mod-yellow text-black px-8 py-4 font-black text-xl shadow-2xl transform -rotate-3 border-2 border-black">
+                        WE ARE HERE
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 border-t border-zinc-900">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <a href="#" class="brand-font text-5xl text-zinc-800 hover:text-mod-yellow transition-colors block mb-6">MOD</a>
+            <p class="text-zinc-600 text-sm">© 2026 MOD Restaurant. All rights reserved. <br class="md:hidden">Designed for the bold.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/27115686558" target="_blank" aria-label="Chat with us on WhatsApp" class="fixed bottom-6 right-6 z-50 bg-mod-yellow text-black w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform duration-300 group hover:bg-white border-2 border-black animate-fade-in" style="animation-delay: 1s;">
+        <i class="fab fa-whatsapp text-3xl md:text-4xl"></i>
+        <!-- Tooltip -->
+        <span class="absolute right-full mr-4 bg-white text-black text-xs font-bold px-3 py-2 rounded shadow-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none hidden md:block">
+            Chat with us
+        </span>
+    </a>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', function () {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.remove('bg-transparent', 'border-transparent');
+                navbar.classList.add('bg-black/95', 'border-gray-800', 'shadow-lg');
+            } else {
+                navbar.classList.add('bg-transparent', 'border-transparent');
+                navbar.classList.remove('bg-black/95', 'border-gray-800', 'shadow-lg');
+            }
+        });
+
+        // Menu Filter Logic
+        function filterMenu(category) {
+            // Update Tab Styles
+            const buttons = document.querySelectorAll('.menu-tab');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-mod-yellow', 'text-black', 'border-mod-yellow');
+                btn.classList.add('text-gray-300', 'border-gray-700');
+            });
+
+            // Highlight clicked button
+            event.target.classList.remove('text-gray-300', 'border-gray-700');
+            event.target.classList.add('bg-mod-yellow', 'text-black', 'border-mod-yellow');
+
+            // Filter Items with Animation
+            const items = document.querySelectorAll('.menu-item');
+            items.forEach(item => {
+                item.classList.remove('animate-fade-in'); // Reset animation
+                void item.offsetWidth; // Trigger reflow
+
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                    item.classList.add('animate-fade-in');
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
